@@ -38,7 +38,7 @@
 
 <div align="center">
 
-<a href="https://t.me/m4krodev"><img src="1.gif" width="160" alt="Telegram channel"></a> <a href="https://t.me/m4krodevchat"><img src="2.gif" width="160" alt="Telegram chat"></a>
+<a href="https://t.me/m4krodev"><img src="1.gif" width="100" alt="Telegram channel"></a> <a href="https://t.me/m4krodevchat"><img src="2.gif" width="100" alt="Telegram chat"></a>
 
 [Channel](https://t.me/m4krodev) · [Chat](https://t.me/m4krodevchat) · [Email](mailto:m4krodosing@gmail.com)
 
