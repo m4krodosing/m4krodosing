@@ -1,31 +1,23 @@
 <div align="center">
 
-<img src="fb-cover.svg" width="600" alt="">
+<img src="p-header.svg" width="600" alt="m4kro.dev: websites, Telegram bots, apps, games, NFT, design, sound">
 
-<img src="3.gif" width="480" alt="m4kro.dev: websites, Telegram bots, automation, NFT artwork and ad banners">
+<img src="3.gif" width="480" alt="m4kro">
 
-<a href="https://t.me/m4krodosing"><img src="fb-about.svg" width="600" alt="About m4kro.dev"></a>
-<a href="https://t.me/m4krodosing"><img src="fb-1.svg" width="600" alt="👋 Hi! Open to new projects: Websites, Bots und Apps für kleine Unternehmen. Write me on Telegram."></a>
-<img src="fb-2.svg" width="600" alt="🌐 Business websites: Websites for small businesses: responsive pages, contact forms, SEO and legal pages.">
-<a href="https://t.me/fpv_drone_game_bot"><img src="fb-3.svg" width="600" alt="🚁 BUZZ RIOT SAFARI: FPV drone game with bomb drops, enemy interceptors and unlockable drones. Online rating and synced progress. Phone and PC."></a>
-<a href="https://t.me/Ich_Bin_Deutsch_Lehrer_Bot"><img src="fb-4.svg" width="600" alt="🗣️ HALLO: Learn German and English: words, progress tracking and awards. Telegram bot + Mini App."></a>
-<a href="https://t.me/kwikemartbot"><img src="fb-5.svg" width="600" alt="💊 Pill Reminder Bot: Medication reminders, one-tap confirmation, 30-day history and alerts to a trusted contact."></a>
-<img src="fb-6.svg" width="600" alt="👨‍👩‍👧 Family app + Telegram bot: A family app with baby sleep tracking. Two people stay in sync through Oracle Cloud and Google. It comes with its own Telegram bot.">
-<img src="fb-7.svg" width="600" alt="🎨 Design &amp; more: Ad banners, creatives and social media posts. Sound design. Apps made for salon businesses. ▶️ YouTube channel.">
-<img src="fb-8.svg" width="600" alt="📈 Trading tools: TRADE//ORACLE: a crypto market analysis web app with live web search. A Python bot that reacts to exchange announcements.">
-<img src="fb-9.svg" width="600" alt="🕹 Browser games: WOOL SORT, a sheep-sorting puzzle, and a top-down drift car game.">
-<img src="fb-10.svg" width="600" alt="🧰 Web &amp; Android apps: ParkPin, a crowdsourced parking map. CourierHelper for delivery work. A work time sheet app.">
-<a href="https://opensea.io/collection/nftblumen"><img src="fb-11.svg" width="600" alt="🌸 BLUMEN NFT: A collection of 35 flower tokens on Arbitrum."></a>
+<a href="https://t.me/fpv_drone_game_bot"><img src="p-1.svg" width="600" alt="BUZZ RIOT SAFARI: FPV drone game: bomb drops, enemy interceptors and unlockable drones. Online rating, synced progress. Phone and PC."></a>
+<img src="p-2.svg" width="600" alt="Family &amp; baby care app: Baby sleep tracking. Two people stay in sync through Oracle Cloud and Google. Comes with its own Telegram bot.">
+<a href="https://opensea.io/collection/nftblumen"><img src="p-3.svg" width="600" alt="NFT collections: Experience creating NFT collections on Arbitrum. BLUMEN: 35 flower tokens."></a>
+<img src="p-4.svg" width="600" alt="Telegram bots &amp; automation: Bots and automation for people and businesses. HALLO teaches German and English. Pill Reminder keeps medication on time.">
+<br><a href="https://t.me/Ich_Bin_Deutsch_Lehrer_Bot">🗣️ Open HALLO</a> · <a href="https://t.me/kwikemartbot">💊 Open Pill Reminder</a><br>
+<img src="p-5.svg" width="600" alt="Business websites: Responsive pages, contact forms, SEO and legal pages.">
+<img src="p-6.svg" width="600" alt="Web &amp; Android apps: Apps for the browser and for Android phones.">
+<img src="p-7.svg" width="600" alt="Banners &amp; advertising: Ad banners and creatives for Telegram and Instagram.">
+<img src="p-8.svg" width="600" alt="Sound design: Sound for digital projects.">
+<img src="p-9.svg" width="600" alt="Content creator: Creating digital content.">
 
-</div>
+<sub>Code and links are in my repositories or in the descriptions. If a project isn't there, the client chose to stay anonymous.</sub>
 
-<img src="t-how.svg" width="100%" alt="How I work">
-
-<img src="process.svg" width="100%" alt="Idea, prototype, build and test, launch, support">
-
-<img src="t-tech.svg" width="100%" alt="Technologies">
-
-<div align="center">
+<br><br>
 
 <img src="https://skillicons.dev/icons?i=html,css,js,py,sqlite,git,github,linux&perline=8" alt="HTML, CSS, JavaScript, Python, SQLite, Git, GitHub, Linux">
 
@@ -34,12 +26,10 @@
   <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/m4krodosing/m4krodosing/output/github-snake.svg">
 </picture>
 
-</div>
+<br>
 
-<div align="center">
+<a href="https://t.me/m4krodev"><img src="c-channel.gif" width="120" alt="Telegram channel"></a>&nbsp;&nbsp;&nbsp;<a href="https://t.me/m4krodevchat"><img src="c-chat.gif" width="120" alt="Telegram chat"></a>
 
-<a href="https://t.me/m4krodev"><img src="1.gif" width="100" alt="Telegram channel"></a> <a href="https://t.me/m4krodevchat"><img src="2.gif" width="100" alt="Telegram chat"></a>
-
-[Channel](https://t.me/m4krodev) · [Chat](https://t.me/m4krodevchat) · [Email](mailto:m4krodosing@gmail.com)
+<a href="https://t.me/m4krodosing">Message me</a> · <a href="mailto:m4krodosing@gmail.com">Email</a>
 
 </div>
